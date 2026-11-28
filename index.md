@@ -42,17 +42,13 @@ I am Sulakshana Rane Mehta, completing my Bachelor of Science in Computer Scienc
 
 ## Original Artifact
 
-[CS-465 Travlr Full-Stack Application](https://github.com/SulakshanaRaneMehta/CS-465)
+[CS-465 Travlr Full-Stack Application](https://github.com/SulakshanaRane/CS-465)
 
 ---
 
-
-
 ## Enhanced Artifact
 
-
-[CS499 Enhanced Travlr Full-Stack Application](https://github.com/SulakshanaRaneMehta/CS499-Travlr-Enhancement)
-
+[CS499 Enhanced Travlr Full-Stack Application](https://github.com/SulakshanaRane/CS499-Travlr-Enhancement)
 
 [Download Final Technical Artifact (ZIP)](assets/downloads/CS499_Travlr_Final_Technical_Artifact.zip)
 
