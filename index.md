@@ -1,4 +1,4 @@
-# Sulakshana Rane Mehta – Computer Science ePortfolio
+# Sulakshana Rane  – Computer Science ePortfolio
 
 ---
 
@@ -28,7 +28,7 @@ My professional self-assessment reflects on my growth throughout the Computer Sc
 
 Welcome to my Computer Science ePortfolio.
 
-I am Sulakshana Rane Mehta, completing my Bachelor of Science in Computer Science at Southern New Hampshire University. This portfolio highlights my growth as a software developer through the enhancement of my CS-465 Travlr Full-Stack Application during the CS-499 Computer Science Capstone. It demonstrates my work in software design and engineering, algorithms and data structures, databases, security, and full-stack development.
+I am Sulakshana Rane, completing my Bachelor of Science in Computer Science at Southern New Hampshire University. This portfolio highlights my growth as a software developer through the enhancement of my CS-465 Travlr Full-Stack Application during the CS-499 Computer Science Capstone. It demonstrates my work in software design and engineering, algorithms and data structures, databases, security, and full-stack development.
 
 ---
 
