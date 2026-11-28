@@ -86,5 +86,5 @@ I am Sulakshana Rane, completing my Bachelor of Science in Computer Science at S
 ## GitHub Profile
 
 
-GitHub: [SulakshanaRaneMehta](https://github.com/SulakshanaRaneMehta)
+GitHub: [SulakshanaRane](https://github.com/SulakshanaRane)
 
